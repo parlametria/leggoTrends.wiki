@@ -10,5 +10,5 @@ Explicação sobre o modelo C4 retirado da página https://c4model.com/.
 
 ## Diagrama de componentes
 
-
+![diagrama de componentes](https://github.com/parlametria/leggoTrends/raw/master/wiki/images/diagrama_de_componentes.png)
 
