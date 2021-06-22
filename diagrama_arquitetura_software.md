@@ -13,3 +13,4 @@ Explicação sobre o modelo C4 retirado da página https://c4model.com/.
 ![diagrama de componentes](https://github.com/parlametria/leggoTrends/raw/master/wiki/images/diagrama_de_componentes.png)
 
 No diagrama acima é possível conferir os principais componentes que participam do processo de gerar os dados da pressão. Vale relembrar que atualmente a parte do cálculo da pressão que vem do Google Trends não está sendo atualizada.
+
